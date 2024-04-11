@@ -1,0 +1,1 @@
+<center> geniustechspace all right reserved </center>
